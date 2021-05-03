@@ -73,7 +73,7 @@ This is also usually the text deisplayed in search engine lists, and the documen
 <title>Semantic HTML - APITeam Doc - Talend</title>
 ```
 
-See [how to write an informative title)(https://www.w3.org/WAI/tips/writing/#provide-informative-unique-page-titles).
+See [how to write an informative title](https://www.w3.org/WAI/tips/writing/#provide-informative-unique-page-titles).
 
 Please note: each page must have a different `title` as a way to disambiguate between two pages.
 
